@@ -6,6 +6,8 @@ import './App.css'
 import Home from './pages/Home/home'
 import SobreNos from './pages/SobreNos/SobreNos'
 import Projetos from './pages/Projetos/Projetos'
+import Login from './pages/Login/Login';
+import Admin from './pages/Admin/Admin';
 
 function App() {
 
@@ -21,6 +23,8 @@ function App() {
           <Route path='/' element={<Home />}/>
           <Route path='/sobrenos' element={<SobreNos />}/>
           <Route path='/projetos' element={<Projetos />}/>
+          <Route path='/login' element={<Login />}/>
+          <Route path="/admin" element={<Admin />} />
         </Routes>
       </Router>
       
